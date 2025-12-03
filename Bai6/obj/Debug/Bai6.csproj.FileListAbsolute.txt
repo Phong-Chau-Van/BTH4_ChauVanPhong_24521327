@@ -1,0 +1,10 @@
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\bin\Debug\Bai6.exe.config
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\bin\Debug\Bai6.exe
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\bin\Debug\Bai6.pdb
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\obj\Debug\Bai6.csproj.AssemblyReference.cache
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\obj\Debug\Bai6.frmFileCopy.resources
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\obj\Debug\Bai6.Properties.Resources.resources
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\obj\Debug\Bai6.csproj.GenerateResource.cache
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\obj\Debug\Bai6.csproj.CoreCompileInputs.cache
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\obj\Debug\Bai6.exe
+D:\study-frame\6.LTTQ\Code\ThucHanh\Tuan4\BTH4_ChauVanPhong_24521327\Bai6\obj\Debug\Bai6.pdb
